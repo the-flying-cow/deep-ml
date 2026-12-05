@@ -12,4 +12,4 @@ def reshape_transpose(t):
     # TODO: reshape to (2, 3) then transpose to (3, 2)
     
     x= torch.reshape(t, (2, 3))
-    return x.transpose(0, 1)
+    return x.T
