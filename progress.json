@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:28:14.081Z",
+  "generated_at": "2026-12-10T15:17:15.791Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -117,6 +117,19 @@
       "last_pushed_at": "2026-12-09T15:28:11.935Z",
       "language": "python",
       "lines": 48
+    },
+    "problem:1227": {
+      "kind": "problem",
+      "id": "1227",
+      "title": "Numerically Stable Softmax",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1227",
+      "path": "problems/1227-numerically-stable-softmax",
+      "first_solved_at": "2026-12-10T15:17:12.346Z",
+      "last_pushed_at": "2026-12-10T15:17:12.346Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
